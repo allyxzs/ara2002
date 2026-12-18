@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420"><rect width="760" height="420" fill="#070b14"/>
+<text x="36" y="46" font-family="sans-serif" font-size="24" font-weight="bold" fill="#eef4ff">ARA 2002 — Robot Vacuum Route Lab</text>
+<text x="36" y="100" font-family="sans-serif" font-size="15" fill="#a9bcd4">path_m</text>
+<rect x="250" y="80" width="430.00" height="26" rx="8" fill="#fbbf24"/>
+<text x="692.00" y="100" font-family="sans-serif" font-size="15" fill="#eef4ff">241.18 m</text>
+<text x="36" y="152" font-family="sans-serif" font-size="15" fill="#a9bcd4">minutes</text>
+<rect x="250" y="132" width="27.47" height="26" rx="8" fill="#fbbf24"/>
+<text x="289.47" y="152" font-family="sans-serif" font-size="15" fill="#eef4ff">15.41 min</text>
+<text x="36" y="204" font-family="sans-serif" font-size="15" fill="#a9bcd4">coverage_pct</text>
+<rect x="250" y="184" width="160.64" height="26" rx="8" fill="#fbbf24"/>
+<text x="422.64" y="204" font-family="sans-serif" font-size="15" fill="#eef4ff">90.10 %</text>
+<text x="36" y="256" font-family="sans-serif" font-size="15" fill="#a9bcd4">charges</text>
+<rect x="250" y="236" width="2.00" height="26" rx="8" fill="#fbbf24"/>
+<text x="264.00" y="256" font-family="sans-serif" font-size="15" fill="#eef4ff">1.00 </text>
+<text x="36" y="308" font-family="sans-serif" font-size="15" fill="#a9bcd4">turns</text>
+<rect x="250" y="288" width="226.43" height="26" rx="8" fill="#fbbf24"/>
+<text x="488.43" y="308" font-family="sans-serif" font-size="15" fill="#eef4ff">127.00 </text>
+<text x="36" y="360" font-family="sans-serif" font-size="15" fill="#a9bcd4">missed_m2</text>
+<rect x="250" y="340" width="15.01" height="26" rx="8" fill="#fbbf24"/>
+<text x="277.01" y="360" font-family="sans-serif" font-size="15" fill="#eef4ff">8.42 m²</text>
+</svg>
